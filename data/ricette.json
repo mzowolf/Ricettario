@@ -1,0 +1,1238 @@
+[
+ {
+  "id": 1,
+  "titolo": "Pasta e ceci espressa al rosmarino",
+  "categoria": "legumi",
+  "difficolta": "facile",
+  "tempo": 20,
+  "porzioni": 4,
+  "stagioni": [
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "vegana",
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 500,
+    "u": "g",
+    "n": "ceci lessati",
+    "x": "in vasetto o scatola, sciacquati"
+   },
+   {
+    "q": 280,
+    "u": "g",
+    "n": "pasta corta",
+    "x": "es. ditalini o tubetti integrali"
+   },
+   {
+    "q": 1,
+    "u": "rametto",
+    "n": "rosmarino fresco",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "spicchio",
+    "n": "aglio",
+    "x": ""
+   },
+   {
+    "q": 0.5,
+    "u": "",
+    "n": "carota",
+    "x": "tritata finemente (soffritto)"
+   },
+   {
+    "q": 0.5,
+    "u": "costa",
+    "n": "sedano",
+    "x": "tritata finemente (soffritto)"
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe nero q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "In una pentola capiente, scalda 2 cucchiai d'olio EVO con l'aglio sbucciato, il tritato di carota e sedano e il rametto di rosmarino. Fai rosolare a fuoco dolce per 3 minuti.",
+   "Aggiungi i ceci sciacquati e fai insaporire per 2 minuti, poi copri con circa 800 ml di acqua calda (o brodo vegetale) e porta a bollore.",
+   "Elimina il rametto di rosmarino e l'aglio. Preleva un paio di cucchiai di ceci, frullali e rimettili in pentola per creare la cremosità.",
+   "Versa la pasta direttamente nella pentola con i ceci e cuoci a fuoco medio mescolando spesso finché risulterà al dente.",
+   "Servi calda con un giro d'olio EVO a crudo e una macinata di pepe nero."
+  ]
+ },
+ {
+  "id": 2,
+  "titolo": "Orata intera al cartoccio con patate ed erbe aromatiche",
+  "categoria": "secondo_pesce",
+  "difficolta": "facile",
+  "tempo": 35,
+  "porzioni": 4,
+  "stagioni": [],
+  "tag": [
+   "senza lattosio",
+   "senza glutine"
+  ],
+  "ingredienti": [
+   {
+    "q": 2,
+    "u": "",
+    "n": "orate intere",
+    "x": "da circa 500-600 g l'una, già eviscerate e desquamate"
+   },
+   {
+    "q": 600,
+    "u": "g",
+    "n": "patate",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "erbe fresche tritate (rosmarino, timo, prezzemolo)",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "limone biologico",
+    "x": "a fettine"
+   },
+   {
+    "q": 1,
+    "u": "spicchio",
+    "n": "aglio",
+    "x": "intero"
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Pela le patate e tagliale a fettine molto sottili. Sbollentale in acqua salata per 4-5 minuti per accelerarne la cottura, poi scolale.",
+   "Sciacqua e asciuga le orate. Inserisci nella pancia di ciascun pesce una fettina di limone, un pezzetto d'aglio e un trito di erbe.",
+   "Prepara due ampi fogli di carta forno o alluminio. Crea un letto di patate sbollentate, sala leggermente e adagia sopra l'orata.",
+   "Condisci con un filo d'olio EVO, sale, pepe ed erbe aromatiche. Chiudi bene i cartocci sigillando i bordi.",
+   "Inforna a 200°C in forno statico preriscaldato per 25 minuti. Servi il cartoccio aperto al momento."
+  ]
+ },
+ {
+  "id": 3,
+  "titolo": "Crema di porri e patate con crostini",
+  "categoria": "zuppa_vellutata",
+  "difficolta": "molto_facile",
+  "tempo": 30,
+  "porzioni": 4,
+  "stagioni": [
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "vegana",
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 500,
+    "u": "g",
+    "n": "porri freschi",
+    "x": "solo la parte bianca e verde chiara"
+   },
+   {
+    "q": 500,
+    "u": "g",
+    "n": "patate a pasta gialla",
+    "x": ""
+   },
+   {
+    "q": 750,
+    "u": "ml",
+    "n": "brodo vegetale leggero",
+    "x": ""
+   },
+   {
+    "q": 6,
+    "u": "fette",
+    "n": "pane casereccio integrale",
+    "x": "fino a 8 fette"
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe nero q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Monda i porri, lavali bene per eliminare la terra e affettali sottilmente. Pela le patate e tagliale a dadini piccoli.",
+   "In una casseruola, stufa i porri con 2 cucchiai d'olio EVO a fuoco dolce per 5 minuti finché risulteranno morbidi.",
+   "Aggiungi le patate, copri con il brodo vegetale caldo e fai cuocere a fuoco medio con coperchio per 20 minuti.",
+   "Nel frattempo, taglia il pane a cubetti e tostalo in forno o in padella con un filo d'olio finché risulterà croccante.",
+   "Frulla la zuppa con un mixer ad immersione fino a ottenere una crema liscia. Aggiusta di sale e pepe e servi nei piatti con i crostini caldi."
+  ]
+ },
+ {
+  "id": 4,
+  "titolo": "Omelette morbida con spinaci saltati",
+  "categoria": "uova",
+  "difficolta": "facile",
+  "tempo": 20,
+  "porzioni": 4,
+  "stagioni": [
+   "primavera",
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "senza glutine",
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 8,
+    "u": "",
+    "n": "uova fresche",
+    "x": ""
+   },
+   {
+    "q": 600,
+    "u": "g",
+    "n": "spinaci freschi",
+    "x": "o surgelati"
+   },
+   {
+    "q": 1,
+    "u": "spicchio",
+    "n": "aglio",
+    "x": "intero"
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe nero q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Lava gli spinaci e cuocili in padella con un filo d'olio e lo spicchio d'aglio per 6-8 minuti finché saranno appassiti. Togli l'aglio, sala e fai intiepidire.",
+   "In una ciotola, sbatti 2 uova per ciascuna omelette (o lavora 4 uova alla volta per 2 padellate grandi) con un pizzico di sale e pepe.",
+   "Scalda una padella antiaderente velata d'olio, versa le uova sbattute e cuoci a fuoco medio-basso muovendo leggermente la padella.",
+   "Quando la superficie dell'omelette è ancora morbida, disponi gli spinaci su una metà e ripiega l'omelette a mezza luna.",
+   "Cuoci ancora 1 minuto per lato e servi subito calda."
+  ]
+ },
+ {
+  "id": 5,
+  "titolo": "Tagliata di manzo con rosmarino e patate al forno",
+  "categoria": "secondo_carne_rossa",
+  "difficolta": "facile",
+  "tempo": 35,
+  "porzioni": 4,
+  "stagioni": [],
+  "tag": [
+   "senza lattosio",
+   "senza glutine"
+  ],
+  "ingredienti": [
+   {
+    "q": 700,
+    "u": "g",
+    "n": "controfiletto o entrecôte di manzo",
+    "x": "in fetta spessa"
+   },
+   {
+    "q": 800,
+    "u": "g",
+    "n": "patate novelle o a pasta gialla",
+    "x": ""
+   },
+   {
+    "q": 2,
+    "u": "rametti",
+    "n": "rosmarino fresco",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale grosso/fior di sale e pepe nero q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Pela le patate, tagliale a spicchi piccoli e condiscile in una teglia con 2 cucchiai d'olio EVO, sale e un rametto di rosmarino. Inforna a 200°C per 30 minuti finché saranno dorate e croccanti.",
+   "Togli la carne dal frigorifero almeno 20 minuti prima di cucinarla per portarla a temperatura ambiente.",
+   "Scalda benissimo una piastra o padella in ghisa. Cuoci la fetta di manzo a fuoco vivo per 3-4 minuti per lato (per una cottura media/al sangue).",
+   "Trasferisci la carne su un tagliere e lasciala riposare 3 minuti avvolta in un foglio d'alluminio.",
+   "Taglia la carne a fettine oblique, cospargi con sale grosso e rosmarino tritato e servi insieme alle patate calde."
+  ]
+ },
+ {
+  "id": 6,
+  "titolo": "Zucchine ripiene di riso, verdure e pangrattato",
+  "categoria": "vegetariano",
+  "difficolta": "facile",
+  "tempo": 45,
+  "porzioni": 4,
+  "stagioni": [
+   "estate",
+   "autunno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "vegana",
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 4,
+    "u": "",
+    "n": "zucchine tonde grandi",
+    "x": "o 6 allungate"
+   },
+   {
+    "q": 200,
+    "u": "g",
+    "n": "riso Ribolla o Carnaroli",
+    "x": "lessato al dente"
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "carota piccolissima",
+    "x": "a dadini sottili"
+   },
+   {
+    "q": 0.5,
+    "u": "costa",
+    "n": "sedano",
+    "x": "a dadini sottili"
+   },
+   {
+    "q": 40,
+    "u": "g",
+    "n": "pangrattato",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "cucchiaio",
+    "n": "capperi dissalati",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale, pepe e prezzemolo q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Lava le zucchine, taglia la calotta superiore e svuotale della polpa interna mantenendo uno spessore di circa 1 cm. Sbollenta i gusci vuoti in acqua salata per 4 minuti.",
+   "Trita la polpa estratta delle zucchine e rosolala in padella con carota, sedano, capperi e un filo d'olio per 8 minuti.",
+   "In una ciotola mescola il riso lessato con le verdure saltate, un trito di prezzemolo, sale e pepe.",
+   "Riempi le zucchine sbollentate con il composto di riso, spolvera la superficie con il pangrattato e un filo d'olio EVO.",
+   "Disponi in una pirofila da forno e cuoci a 190°C per 25 minuti finché la superficie risulterà dorata e croccante."
+  ]
+ },
+ {
+  "id": 7,
+  "titolo": "Bocconcini di pollo al limone e prezzemolo",
+  "categoria": "secondo_carne_bianca",
+  "difficolta": "molto_facile",
+  "tempo": 20,
+  "porzioni": 4,
+  "stagioni": [],
+  "tag": [
+   "senza lattosio"
+  ],
+  "ingredienti": [
+   {
+    "q": 720,
+    "u": "g",
+    "n": "petto di pollo",
+    "x": "tagliato a bocconcini"
+   },
+   {
+    "q": 1.5,
+    "u": "",
+    "n": "limoni biologici",
+    "x": "succo e scorza grattugiata"
+   },
+   {
+    "q": 3,
+    "u": "cucchiai",
+    "n": "farina",
+    "x": "00 o di riso"
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "trito abbondante di prezzemolo fresco",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe nero q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Infarina leggermente i bocconcini di pollo eliminando la farina in eccesso.",
+   "In un'ampia padella antiaderente, scalda 2 cucchiai d'olio EVO e rosola il pollo a fuoco vivace per 5-6 minuti finché risulterà ben dorato da tutti i lati.",
+   "Aggiusta di sale e pepe, versa il succo di limone e la scorza grattugiata. Sfuma a fuoco vivo mescolando continuamente per creare una cremina vellutata.",
+   "Spegni il fuoco, aggiungi il prezzemolo fresco tritato e servi subito ben caldo."
+  ]
+ },
+ {
+  "id": 8,
+  "titolo": "Fagioli cannellini alla campagnola con pomodorini",
+  "categoria": "legumi",
+  "difficolta": "molto_facile",
+  "tempo": 15,
+  "porzioni": 4,
+  "stagioni": [
+   "estate",
+   "autunno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "vegana",
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 500,
+    "u": "g",
+    "n": "fagioli cannellini lessati",
+    "x": "in vasetto o scatola"
+   },
+   {
+    "q": 250,
+    "u": "g",
+    "n": "pomodorini datterini o ciliegino",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "spicchio",
+    "n": "aglio",
+    "x": "intero"
+   },
+   {
+    "q": 1,
+    "u": "rametto",
+    "n": "salvia o origano fresco",
+    "x": ""
+   },
+   {
+    "q": 4,
+    "u": "fette",
+    "n": "pane integrale tostato",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "In una padella antiaderente, rosola l'aglio sbucciato con 2 cucchiai d'olio e le foglie di salvia per 2 minuti.",
+   "Taglia i pomodorini a metà, versali in padella e cuoci a fuoco vivace per 5 minuti finché iniziano ad ammorbidirsi.",
+   "Unisci i fagioli cannellini ben sciacquati e sgocciolati, sala, pepa e lascia insaporire per altri 5 minuti a fuoco medio.",
+   "Elimina l'aglio e servi la spadellata tiepida o calda accompagnata dalle fette di pane tostato."
+  ]
+ },
+ {
+  "id": 9,
+  "titolo": "Filetto di salmone al cartoccio con finocchi",
+  "categoria": "secondo_pesce",
+  "difficolta": "facile",
+  "tempo": 25,
+  "porzioni": 4,
+  "stagioni": [
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "senza glutine"
+  ],
+  "ingredienti": [
+   {
+    "q": 4,
+    "u": "",
+    "n": "filetti di salmone fresco",
+    "x": "circa 160-180 g l'uno"
+   },
+   {
+    "q": 2,
+    "u": "",
+    "n": "finocchi grandi",
+    "x": "di stagione"
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "limone",
+    "x": "succo e fettine"
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "aneto o timo fresco",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe rosa q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Lava i finocchi e affettali sottilmente (usando preferibilmente una mandolina). Sbollentali per 3 minuti in acqua bollente e scolali.",
+   "Prepara 4 fogli di carta forno. Crea una base di finocchi sbollentati e adagia sopra ciascun filetto di salmone.",
+   "Condisci ogni cartoccio con un filo d'olio EVO, un goccio di succo di limone, sale, pepe rosa ed erbe aromatiche.",
+   "Chiudi ermeticamente i fogli a pacchetto e disponili su una teglia.",
+   "Inforna a 190°C per 15-18 minuti in forno statico preriscaldato."
+  ]
+ },
+ {
+  "id": 10,
+  "titolo": "Vellutata di broccoli e patate",
+  "categoria": "zuppa_vellutata",
+  "difficolta": "molto_facile",
+  "tempo": 25,
+  "porzioni": 4,
+  "stagioni": [
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "vegana",
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 700,
+    "u": "g",
+    "n": "broccoli freschi",
+    "x": "cimette e gambi pelati"
+   },
+   {
+    "q": 400,
+    "u": "g",
+    "n": "patate",
+    "x": ""
+   },
+   {
+    "q": 0.5,
+    "u": "",
+    "n": "carota",
+    "x": "per il soffritto"
+   },
+   {
+    "q": 0.5,
+    "u": "costa",
+    "n": "sedano",
+    "x": "per il soffritto"
+   },
+   {
+    "q": 700,
+    "u": "ml",
+    "n": "brodo vegetale",
+    "x": ""
+   },
+   {
+    "q": 6,
+    "u": "fette",
+    "n": "pane casereccio",
+    "x": "per crostini"
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Rosola leggermente la carota e il sedano tritati in una pentola con 2 cucchiai d'olio.",
+   "Aggiungi le patate pelate a cubetti e i broccoli lavati e ridotti in cime. Copri con il brodo vegetale caldo.",
+   "Cuoci a fuoco medio per 20 minuti finché patate e broccoli saranno teneri.",
+   "Nel frattempo, tosta il pane a cubetti in forno con un filo d'olio ed erbe aromatiche.",
+   "Frulla la zuppa fino a renderla uniforme e cremosissima. Aggiusta di sale e servi con i crostini tostati."
+  ]
+ },
+ {
+  "id": 11,
+  "titolo": "Pollo alla cacciatora (con pomodoro e olive)",
+  "categoria": "secondo_carne_bianca",
+  "difficolta": "facile",
+  "tempo": 35,
+  "porzioni": 4,
+  "stagioni": [
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "senza glutine"
+  ],
+  "ingredienti": [
+   {
+    "q": 720,
+    "u": "g",
+    "n": "petto di pollo o fusi di pollo spellati",
+    "x": ""
+   },
+   {
+    "q": 350,
+    "u": "g",
+    "n": "polpa di pomodoro o datterini in scatola",
+    "x": ""
+   },
+   {
+    "q": 80,
+    "u": "g",
+    "n": "olive nere o taggiasche denocciolate",
+    "x": ""
+   },
+   {
+    "q": 0.5,
+    "u": "bicchiere",
+    "n": "vino bianco secco",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "rametto",
+    "n": "rosmarino",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "foglia",
+    "n": "alloro",
+    "x": ""
+   },
+   {
+    "q": 0.5,
+    "u": "",
+    "n": "carota",
+    "x": "soffritto"
+   },
+   {
+    "q": 0.5,
+    "u": "costa",
+    "n": "sedano",
+    "x": "soffritto"
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Rosola il soffritto di carota e sedano in un tegame con 2 cucchiai d'olio EVO.",
+   "Aggiungi il pollo a pezzi e rosolalo a fuoco vivo per 5 minuti finché prende colore su tutti i lati.",
+   "Sfuma con il vino bianco e lascia evaporare l'alcool per 2 minuti.",
+   "Aggiungi la polpa di pomodoro, le olive, il rosmarino e l'alloro. Copri con coperchio e cuoci a fuoco dolce per 20-25 minuti.",
+   "Servi il pollo ben caldo ricoperto dal suo sugo ricco."
+  ]
+ },
+ {
+  "id": 12,
+  "titolo": "Straccetti di manzo con funghi trifolati",
+  "categoria": "secondo_carne_rossa",
+  "difficolta": "facile",
+  "tempo": 20,
+  "porzioni": 4,
+  "stagioni": [
+   "autunno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "senza glutine"
+  ],
+  "ingredienti": [
+   {
+    "q": 650,
+    "u": "g",
+    "n": "fettine sottili di manzo",
+    "x": "straccetti"
+   },
+   {
+    "q": 500,
+    "u": "g",
+    "n": "funghi misti o champignon/pioppini freschi",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "spicchio",
+    "n": "aglio",
+    "x": "intero"
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "trito di prezzemolo fresco",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe nero q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Pulisci i funghi ed affettali. In una padella scalda l'aglio con 2 cucchiai d'olio e rosola i funghi a fuoco vivace per 8-10 minuti. Togli l'aglio, sala e metti i funghi da parte in un piatto.",
+   "Nella stessa padella ben calda, aggiungi un filo d'olio e salta gli straccetti di manzo per soli 2-3 minuti a fuoco fortissimo per mantenerli teneri.",
+   "Riunisci i funghi in padella con la carne, sala, pepa e mescola a fuoco vivo per 1 minuto per amalgamare i sapori.",
+   "Spolvera con prezzemolo fresco e servi subito."
+  ]
+ },
+ {
+  "id": 13,
+  "titolo": "Couscous con verdure di stagione e mandorle",
+  "categoria": "vegetariano",
+  "difficolta": "molto_facile",
+  "tempo": 25,
+  "porzioni": 4,
+  "stagioni": [
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "vegana",
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 280,
+    "u": "g",
+    "n": "couscous precotto",
+    "x": ""
+   },
+   {
+    "q": 300,
+    "u": "g",
+    "n": "zucca pulita",
+    "x": "a dadini"
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "finocchio",
+    "x": "a dadini"
+   },
+   {
+    "q": 2,
+    "u": "",
+    "n": "carote",
+    "x": "a dadini"
+   },
+   {
+    "q": 40,
+    "u": "g",
+    "n": "mandorle pelate",
+    "x": "a scaglie o tostate"
+   },
+   {
+    "q": 1,
+    "u": "cucchiaino",
+    "n": "curry dolce",
+    "x": "o curcuma"
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "In una padella antiaderente, salta zucca, carote e finocchi con 2 cucchiai d'olio e mezzo bicchiere d'acqua per 12-15 minuti finché saranno teneri ma croccanti.",
+   "Tosta le mandorle in un padellino a secco per 2 minuti.",
+   "Metti il couscous in una ciotola capiente, aggiungi il curry, un pizzico di sale, un cucchiaio d'olio e copri con circa 300 ml di acqua bollente salata. Copri con un piatto per 5 minuti.",
+   "Sgrana il couscous con una forchetta, unisci le verdure saltate e decora con le mandorle tostate prima di servire."
+  ]
+ },
+ {
+  "id": 14,
+  "titolo": "Uova sode con finocchi al vapore e crostini",
+  "categoria": "uova",
+  "difficolta": "molto_facile",
+  "tempo": 20,
+  "porzioni": 4,
+  "stagioni": [
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 8,
+    "u": "",
+    "n": "uova fresche",
+    "x": ""
+   },
+   {
+    "q": 800,
+    "u": "g",
+    "n": "finocchi freschi",
+    "x": ""
+   },
+   {
+    "q": 6,
+    "u": "fette",
+    "n": "pane casereccio tostato",
+    "x": ""
+   },
+   {
+    "q": 0.5,
+    "u": "",
+    "n": "limone",
+    "x": "solo il succo"
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe nero q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Monda i finocchi, lavali e tagliali a spicchi sottili. Cuocili al vapore per 10-12 minuti finché saranno teneri.",
+   "Immergi le uova in un pentolino d'acqua fredda, porta a bollore e cuoci per 8 minuti. Passale sotto acqua fredda per sbucciarle facilmente e tagliale a metà.",
+   "Tosta il pane in forno e taglialo a bastoncini per ottenere i crostini.",
+   "Condisci i finocchi caldi con un'emulsione di olio EVO, succo di limone, sale e pepe.",
+   "Impiatta le uova sode accanto ai finocchi e accompagna con i crostini di pane."
+  ]
+ },
+ {
+  "id": 15,
+  "titolo": "Zuppa rustica di lenticchie rosse e curcuma",
+  "categoria": "legumi",
+  "difficolta": "molto_facile",
+  "tempo": 25,
+  "porzioni": 4,
+  "stagioni": [
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "vegana",
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 300,
+    "u": "g",
+    "n": "lenticchie rosse decorticate",
+    "x": "non richiedono ammollo"
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "carota",
+    "x": "tritata per il soffritto"
+   },
+   {
+    "q": 1,
+    "u": "costa",
+    "n": "sedano",
+    "x": "tritato per il soffritto"
+   },
+   {
+    "q": 1,
+    "u": "cucchiaino",
+    "n": "curcuma",
+    "x": "o curry dolce"
+   },
+   {
+    "q": 750,
+    "u": "ml",
+    "n": "brodo vegetale",
+    "x": ""
+   },
+   {
+    "q": 4,
+    "u": "fette",
+    "n": "pane casereccio tostato",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Rosola la carota e il sedano in una pentola con 2 cucchiai d'olio per 3 minuti.",
+   "Sciacqua bene le lenticchie rosse, uniscile al soffritto, aggiungi la curcuma e copri con il brodo vegetale caldo.",
+   "Cuoci a fuoco medio per circa 15-18 minuti: le lenticchie si sfalderanno da sole creando una consistenza cremosa e avvolgente.",
+   "Aggiusta di sale e pepe e servi calda accompagnata con pane tostato."
+  ]
+ },
+ {
+  "id": 16,
+  "titolo": "Branzino intero al cartoccio con bietole",
+  "categoria": "secondo_pesce",
+  "difficolta": "facile",
+  "tempo": 35,
+  "porzioni": 4,
+  "stagioni": [
+   "primavera",
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "senza glutine"
+  ],
+  "ingredienti": [
+   {
+    "q": 2,
+    "u": "",
+    "n": "branzini interi",
+    "x": "da circa 500 g l'uno, eviscerati e desquamati"
+   },
+   {
+    "q": 600,
+    "u": "g",
+    "n": "bietole fresche",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "spicchio",
+    "n": "aglio",
+    "x": "intero"
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "limone",
+    "x": "succo e fettine"
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Lava le bietole e scottale in padella con un filo d'olio e lo spicchio d'aglio per 6 minuti finché appassiscono. Togli l'aglio.",
+   "Prepara i fogli per il cartoccio. Crea un letto di bietole e adagia sopra i branzini.",
+   "Inserisci nella pancia del pesce una fettina di limone, sale e un rametto di erbe aromatiche.",
+   "Chiudi ermeticamente i cartocci ed inforna a 200°C in forno statico per 25 minuti."
+  ]
+ },
+ {
+  "id": 17,
+  "titolo": "Vellutata di zucca e carote con crostini",
+  "categoria": "zuppa_vellutata",
+  "difficolta": "molto_facile",
+  "tempo": 30,
+  "porzioni": 4,
+  "stagioni": [
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "vegana",
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 600,
+    "u": "g",
+    "n": "zucca Mantovana o Moscata",
+    "x": "pulita"
+   },
+   {
+    "q": 300,
+    "u": "g",
+    "n": "carote",
+    "x": ""
+   },
+   {
+    "q": 200,
+    "u": "g",
+    "n": "patate",
+    "x": ""
+   },
+   {
+    "q": 750,
+    "u": "ml",
+    "n": "brodo vegetale",
+    "x": ""
+   },
+   {
+    "q": 6,
+    "u": "fette",
+    "n": "pane tostato",
+    "x": "a cubetti"
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, noce moscata, sale e pepe q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Taglia zucca, carote e patate a dadini piccoli.",
+   "Metti tutte le verdure in una pentola, copri con il brodo vegetale caldo e cuoci per 20-22 minuti a fuoco medio.",
+   "Frulla il tutto con il mixer fino a ottenere una crema soffice. Aggiungi un pizzico di noce moscata, sale e pepe.",
+   "Servi nei piatti completando con olio EVO a crudo e i crostini di pane tostato."
+  ]
+ },
+ {
+  "id": 18,
+  "titolo": "Frittata al forno con patate e zucchine",
+  "categoria": "uova",
+  "difficolta": "facile",
+  "tempo": 40,
+  "porzioni": 4,
+  "stagioni": [
+   "estate",
+   "autunno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "senza glutine",
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 8,
+    "u": "",
+    "n": "uova fresche",
+    "x": ""
+   },
+   {
+    "q": 400,
+    "u": "g",
+    "n": "patate",
+    "x": ""
+   },
+   {
+    "q": 400,
+    "u": "g",
+    "n": "zucchine",
+    "x": ""
+   },
+   {
+    "q": 0.5,
+    "u": "",
+    "n": "carota piccolissima",
+    "x": "per la base"
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe nero q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Pela patate e zucchine e tagliale a dadini piccoli. Rosolale in padella con 2 cucchiai d'olio per 12 minuti finché tenderanno ad ammorbidirsi.",
+   "In una ciotola sbatti le uova con sale e pepe. Unisci le verdure intiepidite e mescola.",
+   "Versa il composto in una teglia da forno rivestita di carta forno.",
+   "Inforna a 180°C per 20-25 minuti finché la frittata risulterà ben soda e dorata in superficie."
+  ]
+ },
+ {
+  "id": 19,
+  "titolo": "Burger di manzo fatti in casa con verdure grigliate",
+  "categoria": "secondo_carne_rossa",
+  "difficolta": "molto_facile",
+  "tempo": 25,
+  "porzioni": 4,
+  "stagioni": [
+   "estate",
+   "autunno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "senza glutine"
+  ],
+  "ingredienti": [
+   {
+    "q": 600,
+    "u": "g",
+    "n": "macinato magro di manzo",
+    "x": ""
+   },
+   {
+    "q": 2,
+    "u": "",
+    "n": "zucchine",
+    "x": "per grigliare"
+   },
+   {
+    "q": 2,
+    "u": "",
+    "n": "finocchi",
+    "x": "per grigliare"
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "trito di erbe fini",
+    "x": "prezzemolo, timo"
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale e pepe q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "In una ciotola lavora la carne macinata con erbe fini, sale e pepe. Forma 4 burger ben compatti.",
+   "Taglia zucchine e finocchi a fette per il lungo e grigliali su una piastra ben calda per 3 minuti per lato. Condisci le verdure con olio, sale e succo di limone.",
+   "Sulla stessa piastra calda, cuoci i burger di manzo per 4 minuti per lato a fuoco medio.",
+   "Servi i burger caldi accompagnati dalle verdure grigliate."
+  ]
+ },
+ {
+  "id": 20,
+  "titolo": "Sformato di patate e funghi",
+  "categoria": "vegetariano",
+  "difficolta": "facile",
+  "tempo": 45,
+  "porzioni": 4,
+  "stagioni": [
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "vegana",
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 700,
+    "u": "g",
+    "n": "patate",
+    "x": ""
+   },
+   {
+    "q": 400,
+    "u": "g",
+    "n": "funghi coltivati",
+    "x": "champignon o pioppini"
+   },
+   {
+    "q": 1,
+    "u": "spicchio",
+    "n": "aglio",
+    "x": "intero"
+   },
+   {
+    "q": 40,
+    "u": "g",
+    "n": "pangrattato",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale, pepe e prezzemolo q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Lessa le patate con la buccia per 25 minuti, poi pelale e schiacciale con uno schiacciapatate in una ciotola.",
+   "In una padella trifola i funghi con l'aglio e l'olio per 8 minuti. Togli l'aglio ed uniscili alle patate schiacciate con sale, pepe e prezzemolo.",
+   "Ungi una teglia da forno, versa il composto di patate e funghi e livellalo.",
+   "Spolvera la superficie con il pangrattato ed un filo d'olio. Inforna a 200°C per 20 minuti finché si forma una crosticina dorata."
+  ]
+ },
+ {
+  "id": 21,
+  "titolo": "Involtini di pollo con prosciutto e bietole stufate",
+  "categoria": "secondo_carne_bianca",
+  "difficolta": "facile",
+  "tempo": 30,
+  "porzioni": 4,
+  "stagioni": [
+   "primavera",
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio"
+  ],
+  "ingredienti": [
+   {
+    "q": 600,
+    "u": "g",
+    "n": "fettine sottili di petto di pollo",
+    "x": ""
+   },
+   {
+    "q": 100,
+    "u": "g",
+    "n": "prosciutto cotto di alta qualità",
+    "x": "senza lattosio/caseina"
+   },
+   {
+    "q": 400,
+    "u": "g",
+    "n": "bietole fresche stufate",
+    "x": ""
+   },
+   {
+    "q": 0.5,
+    "u": "bicchiere",
+    "n": "vino bianco secco",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "olio extravergine d'oliva, sale, pepe e stuzzicadenti q.b.",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Stendi le fettine di pollo su un tagliere, adagia sopra mezza fetta di prosciutto cotto e un po' di bietole stufate e ben strizzate.",
+   "Arrotola gli involtini e fissali con uno stuzzicadenti.",
+   "Rosola gli involtini in padella con 2 cucchiai d'olio EVO a fuoco vivace per 5 minuti girandoli da ogni lato.",
+   "Sfuma con il vino bianco, aggiusta di sale e pepe e prosegui la cottura con coperchio per 10 minuti. Servi caldi."
+  ]
+ }
+]
