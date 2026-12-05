@@ -1346,5 +1346,62 @@
    "Aggiungere il radicchio al riso superata la metà della cottura.",
    "Tagliare il gorgonzola a cubetti, aggiungerlo per gli ultimi 5 minuti di cottura del riso per mantecarlo."
   ]
+ },
+ {
+  "id": 24,
+  "titolo": "Pasta al forno",
+  "categoria": "primo",
+  "difficolta": "media",
+  "tempo": 60,
+  "porzioni": 4,
+  "stagioni": [
+   "primavera",
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "vegetariana",
+   "vegana"
+  ],
+  "ingredienti": [
+   {
+    "q": 300,
+    "u": "g",
+    "n": "tortiglioni",
+    "x": ""
+   },
+   {
+    "q": 250,
+    "u": "g",
+    "n": "passata di pomodoro",
+    "x": ""
+   },
+   {
+    "q": 500,
+    "u": "g",
+    "n": "latte",
+    "x": ""
+   },
+   {
+    "q": 50,
+    "u": "g",
+    "n": "burro",
+    "x": ""
+   },
+   {
+    "q": 50,
+    "u": "g",
+    "n": "farina",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Precuocere la pasta scolandola al dente",
+   "Cuocere la passata tirandola, aggiungete sapori (timo e origano) a piacere",
+   "Preparare la besciamella: fare sciogliere il burro e aggiungere la farina senza creare grumi, quindi aggiungere il latte continuando a mescolare.",
+   "Mescolare il sugo di pomodoro con la besciamella e condire la pasta.",
+   "In una teglia versare la pasta condita e ricopritela di parmigiano grattugiato.",
+   "Infornare a 180° per 15 minuti in forno statico e altri 5 minuti con la funzione grill ventilato"
+  ]
  }
 ]
