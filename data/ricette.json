@@ -1284,5 +1284,67 @@
    "Dal momento del fischio, abbassare l'intensità del fornello in modo da mantenere un leggero fischio.",
    "Continuare la cottura per 30-40 minuti a seconda della grandezza della carne"
   ]
+ },
+ {
+  "id": 23,
+  "titolo": "Risotto al Radicchio e Gorgonzola",
+  "categoria": "primo",
+  "difficolta": "media",
+  "tempo": 45,
+  "porzioni": 4,
+  "stagioni": [
+   "inverno"
+  ],
+  "tag": [
+   "senza glutine",
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 300,
+    "u": "g",
+    "n": "riso Carnaroli",
+    "x": ""
+   },
+   {
+    "q": 200,
+    "u": "g",
+    "n": "gorgonzola",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "radicchio rosso",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "carota",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "cipolla",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "sedano",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Se non si ha a disposizione del brodo di carne, preparare del brodo vegetale con carota, sedano e cipolla.",
+   "Tostate il riso in una casseruola",
+   "Aggiungete qualche mestolo di brodo in modo da coprire il riso.",
+   "Continuare ad aggiungere ogni volta che il brodo si asciuga.",
+   "Mondare le foglie del radicchio e tagliarle a listarelle di 2cm di lato privandole della parte bianca centrale.",
+   "Aggiungere il radicchio al riso superata la metà della cottura.",
+   "Tagliare il gorgonzola a cubetti, aggiungerlo per gli ultimi 5 minuti di cottura del riso per mantecarlo."
+  ]
  }
 ]
