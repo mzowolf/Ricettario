@@ -1460,5 +1460,24 @@
    "In una teglia versare la pasta condita e ricopritela di parmigiano grattugiato.",
    "Infornare a 180° per 15 minuti in forno statico e altri 5 minuti con la funzione grill ventilato"
   ]
+ },
+ {
+  "id": 26,
+  "titolo": "Risotto allo zafferano",
+  "categoria": "primo",
+  "difficolta": "media",
+  "tempo": 30,
+  "porzioni": 4,
+  "stagioni": [],
+  "tag": [],
+  "ingredienti": [
+   {
+    "q": 320,
+    "u": "g",
+    "n": "riso Carnaroli",
+    "x": ""
+   }
+  ],
+  "passi": []
  }
 ]
