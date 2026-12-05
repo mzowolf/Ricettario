@@ -1234,5 +1234,55 @@
    "Rosola gli involtini in padella con 2 cucchiai d'olio EVO a fuoco vivace per 5 minuti girandoli da ogni lato.",
    "Sfuma con il vino bianco, aggiusta di sale e pepe e prosegui la cottura con coperchio per 10 minuti. Servi caldi."
   ]
+ },
+ {
+  "id": 22,
+  "titolo": "Lesso",
+  "categoria": "secondo_carne_rossa",
+  "difficolta": "facile",
+  "tempo": 60,
+  "porzioni": 4,
+  "stagioni": [
+   "primavera",
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "senza glutine"
+  ],
+  "ingredienti": [
+   {
+    "q": 500,
+    "u": "g",
+    "n": "lesso",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "carota",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "sedano",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "cipolla",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Far bollire l'acqua nella pentola con carota, sedano, cipolla infilzata con i chiodi di garofano.",
+   "Al bollore aggiungere una presa di sale grosso e la carne.",
+   "Chiudere la pentola a pressione e lasciare la fiamma alta fino al fischio.",
+   "Dal momento del fischio, abbassare l'intensità del fornello in modo da mantenere un leggero fischio.",
+   "Continuare la cottura per 30-40 minuti a seconda della grandezza della carne"
+  ]
  }
 ]
