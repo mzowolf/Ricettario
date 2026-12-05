@@ -1537,5 +1537,42 @@
    }
   ],
   "passi": []
+ },
+ {
+  "id": 28,
+  "titolo": "Ravioli alle erbette",
+  "categoria": "primo",
+  "difficolta": "molto_facile",
+  "tempo": 20,
+  "porzioni": 2,
+  "stagioni": [
+   "primavera",
+   "estate",
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 150,
+    "u": "g",
+    "n": "Ravioli alle erbette",
+    "x": ""
+   },
+   {
+    "q": 70,
+    "u": "g",
+    "n": "burro",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Bollire l'acqua e salarla",
+   "Buttare i ravioli e cuocere per 3 minuti",
+   "Far sciogliere il burro in un pentolino",
+   "Versare il burro sui ravioli e spolverare con il parmigiano"
+  ]
  }
 ]
