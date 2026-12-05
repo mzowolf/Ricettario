@@ -1465,20 +1465,59 @@
   "id": 26,
   "titolo": "Risotto allo zafferano",
   "categoria": "primo",
-  "difficolta": "media",
-  "tempo": 30,
+  "difficolta": "facile",
+  "tempo": 45,
   "porzioni": 4,
-  "stagioni": [],
-  "tag": [],
+  "stagioni": [
+   "primavera",
+   "estate",
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "senza glutine"
+  ],
   "ingredienti": [
    {
-    "q": 320,
+    "q": 300,
     "u": "g",
     "n": "riso Carnaroli",
     "x": ""
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "carota",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "cipolla",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "sedano",
+    "x": ""
+   },
+   {
+    "q": 7,
+    "u": "g",
+    "n": "zafferano",
+    "x": ""
    }
   ],
-  "passi": []
+  "passi": [
+   "Se non si ha a disposizione del brodo di carne, preparare del brodo vegetale con carota, sedano e cipolla.",
+   "Tostate il riso in una casseruola",
+   "Aggiungete qualche mestolo di brodo in modo da coprire il riso.",
+   "Continuare ad aggiungere ogni volta che il brodo si asciuga.",
+   "Aggiungere lo zafferano negli ultimi 5 minuti di cottura del riso",
+   "Se possibile aggiungere 2 cucchiaini di burro per mantecare il riso."
+  ]
  },
  {
   "id": 27,
