@@ -1574,5 +1574,54 @@
    "Far sciogliere il burro in un pentolino",
    "Versare il burro sui ravioli e spolverare con il parmigiano"
   ]
+ },
+ {
+  "id": 29,
+  "titolo": "Cosce di pollo al forno al limone con patate",
+  "categoria": "secondo_carne_bianca",
+  "difficolta": "media",
+  "tempo": 60,
+  "porzioni": 4,
+  "stagioni": [
+   "primavera",
+   "estate",
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "senza glutine",
+   "vegetariana",
+   "vegana"
+  ],
+  "ingredienti": [
+   {
+    "q": 8,
+    "u": "",
+    "n": "cosce di pollo",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "limone",
+    "x": ""
+   },
+   {
+    "q": 500,
+    "u": "g",
+    "n": "patate",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Preriscaldare il forno a 200°.",
+   "Deporre le cosce di pollo su una pirofila leggermente unta, salarle e dare un giro d'olio.",
+   "Grattare la scorza di limone e metterla sopra alle cosce.",
+   "Spremere il limone grattato e versare il succo sopra le cosce",
+   "Pelare le patate e tagliarle a cubetti.",
+   "Deporre le patate in una seconda pirofila leggermente unta e salare generosamente",
+   "Cuocere per 35 minuti a forno statico, quindi altri 5 minuti con grill per dorare la superfice"
+  ]
  }
 ]
