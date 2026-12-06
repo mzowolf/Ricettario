@@ -1729,5 +1729,68 @@
    "Versare il composto di uova e spinaci nella padella, abbassare l'intensità del fornello e coprire con un coperchio.",
    "Una volta che la superfice è rappresa, girare la frittata e terminare la cottura per 2 minuti a intensità alta"
   ]
+ },
+ {
+  "id": 32,
+  "titolo": "Frittata agli spinaci",
+  "categoria": "uova",
+  "difficolta": "facile",
+  "tempo": 30,
+  "porzioni": 4,
+  "stagioni": [
+   "primavera",
+   "estate",
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "vegetariana"
+  ],
+  "ingredienti": [
+   {
+    "q": 5,
+    "u": "",
+    "n": "uova",
+    "x": ""
+   },
+   {
+    "q": 500,
+    "u": "g",
+    "n": "spinaci",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "Parmigiano qb",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "Sale qb",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "Pan grattato qb",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "Noce moscata qb",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Sbattere le uova in una terrina",
+   "Aggiungere una spolverata di noce moscata, 1 cucchiaino di parmigiano, 1 cucchiaino di pan grattato e un pizzico di sale e sbattere per amalgamare tutto.",
+   "Aggiungere gli spinaci ben strizzati e mescolare il tutto.",
+   "Riscaldare la padella antiaderente in modo che sia molto rovente.",
+   "Versare il composto di uova e spinaci nella padella, abbassare l'intensità del fornello e coprire con un coperchio.",
+   "Una volta che la superfice è rappresa, girare la frittata e terminare la cottura per 2 minuti a intensità alta"
+  ]
  }
 ]
