@@ -1623,5 +1623,48 @@
    "Deporre le patate in una seconda pirofila leggermente unta e salare generosamente",
    "Cuocere per 35 minuti a forno statico, quindi altri 5 minuti con grill per dorare la superfice"
   ]
+ },
+ {
+  "id": 30,
+  "titolo": "Omelette prosciutto e sottiletta",
+  "categoria": "uova",
+  "difficolta": "molto_facile",
+  "tempo": 30,
+  "porzioni": 4,
+  "stagioni": [
+   "primavera",
+   "estate",
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza glutine"
+  ],
+  "ingredienti": [
+   {
+    "q": 8,
+    "u": "",
+    "n": "uova",
+    "x": ""
+   },
+   {
+    "q": 100,
+    "u": "g",
+    "n": "prosciutto cotto",
+    "x": ""
+   },
+   {
+    "q": 2,
+    "u": "",
+    "n": "sottilette",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "In una ciotola, sbatti 2 uova per ciascuna omelette (o lavora 4 uova alla volta per 2 padellate grandi) con un pizzico di sale e pepe.",
+   "Scalda una padella antiaderente velata d'olio, versa le uova sbattute e cuoci a fuoco medio-basso muovendo leggermente la padella.",
+   "Quando la superficie dell'omelette è ancora morbida, disponi 1 fetta di prosciutto e mezza sottiletta e ripiega l'omelette a mezza luna.",
+   "Cuoci ancora 1 minuto per lato e servi subito calda."
+  ]
  }
 ]
