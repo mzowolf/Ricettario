@@ -1792,5 +1792,24 @@
    "Versare il composto di uova e spinaci nella padella, abbassare l'intensità del fornello e coprire con un coperchio.",
    "Una volta che la superfice è rappresa, girare la frittata e terminare la cottura per 2 minuti a intensità alta"
   ]
+ },
+ {
+  "id": 33,
+  "titolo": "Pasta allo scoglio",
+  "categoria": "primo",
+  "difficolta": "facile",
+  "tempo": 30,
+  "porzioni": 4,
+  "stagioni": [
+   "primavera",
+   "estate",
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio"
+  ],
+  "ingredienti": [],
+  "passi": []
  }
 ]
