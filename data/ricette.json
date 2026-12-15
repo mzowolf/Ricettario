@@ -1811,5 +1811,56 @@
   ],
   "ingredienti": [],
   "passi": []
+ },
+ {
+  "id": 34,
+  "titolo": "Cotolette",
+  "categoria": "secondo_carne_rossa",
+  "difficolta": "media",
+  "tempo": 30,
+  "porzioni": 4,
+  "stagioni": [
+   "primavera",
+   "estate",
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio"
+  ],
+  "ingredienti": [
+   {
+    "q": 2,
+    "u": "",
+    "n": "uova",
+    "x": ""
+   },
+   {
+    "q": 200,
+    "u": "g",
+    "n": "pan grattato",
+    "x": ""
+   },
+   {
+    "q": 600,
+    "u": "g",
+    "n": "bistecche",
+    "x": ""
+   },
+   {
+    "q": 1,
+    "u": "",
+    "n": "limone",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "sbattere le uova in una fondina",
+   "versare il pane in una seconda fondina",
+   "impanare le bistecche prima nell'uovo e poi nel pan grattato",
+   "Scaldare l'olio in una padella bassa e larga, testare con un po' di panatura la temperatura: l'olio è pronto se frigge nell'istante dell'inserimento",
+   "Cuocere le cotolette prima su un lato e poi sull'altro",
+   "Servire con sale e limone"
+  ]
  }
 ]
