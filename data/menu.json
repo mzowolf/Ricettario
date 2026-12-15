@@ -215,5 +215,12 @@
   "pasto": "cena",
   "ricetta": 7,
   "persone": 4
+ },
+ {
+  "id": 49,
+  "data": "2026-12-19",
+  "pasto": "pranzo",
+  "ricetta": 34,
+  "persone": 4
  }
 ]
