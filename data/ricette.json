@@ -961,7 +961,7 @@
   "titolo": "Vellutata di zucca e carote con crostini",
   "categoria": "zuppa_vellutata",
   "difficolta": "molto_facile",
-  "tempo": 30,
+  "tempo": 40,
   "porzioni": 4,
   "stagioni": [
    "autunno",
@@ -969,8 +969,8 @@
   ],
   "tag": [
    "senza lattosio",
-   "vegana",
-   "vegetariana"
+   "vegetariana",
+   "vegana"
   ],
   "ingredienti": [
    {
@@ -983,12 +983,6 @@
     "q": 300,
     "u": "g",
     "n": "carote",
-    "x": ""
-   },
-   {
-    "q": 200,
-    "u": "g",
-    "n": "patate",
     "x": ""
    },
    {
@@ -1011,9 +1005,11 @@
    }
   ],
   "passi": [
-   "Taglia zucca, carote e patate a dadini piccoli.",
-   "Metti tutte le verdure in una pentola, copri con il brodo vegetale caldo e cuoci per 20-22 minuti a fuoco medio.",
-   "Frulla il tutto con il mixer fino a ottenere una crema soffice. Aggiungi un pizzico di noce moscata, sale e pepe.",
+   "Preparare il brodo vegetale con sedano, carota e cipolla.",
+   "Taglia zucca e carote a dadini piccoli.",
+   "Metti tutte le verdure nel boccale del Bimby, copri con il brodo vegetale caldo e cuoci per 30 minuti a 100° velocità 1, senza mettere il misurino.",
+   "Frulla il tutto a velocità 5 per 15 secondi.",
+   "Quindi esegui una rampa da velocità 4 a velocità 8, ogni step da 12 secondi. Aggiungi un pizzico di noce moscata, sale e pepe e zenzero.",
    "Servi nei piatti completando con olio EVO a crudo e i crostini di pane tostato."
   ]
  },
