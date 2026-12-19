@@ -1907,5 +1907,54 @@
    "Schiaccia con un cucchiaio qualche ciuffo di broccolo e manteca con acqua di cottura per fare una cremina che amalgami la pasta.",
    "Completa con le mandorle tostate al posto del formaggio."
   ]
+ },
+ {
+  "id": 36,
+  "titolo": "Pasta broccoli e mandorle",
+  "categoria": "primo",
+  "difficolta": "facile",
+  "tempo": 30,
+  "porzioni": 4,
+  "stagioni": [
+   "primavera",
+   "autunno",
+   "inverno"
+  ],
+  "tag": [
+   "senza lattosio",
+   "vegana"
+  ],
+  "ingredienti": [
+   {
+    "q": 400,
+    "u": "g",
+    "n": "pasta corta",
+    "x": ""
+   },
+   {
+    "q": 600,
+    "u": "g",
+    "n": "broccoli",
+    "x": ""
+   },
+   {
+    "q": 40,
+    "u": "g",
+    "n": "mandorle a lamelle",
+    "x": ""
+   },
+   {
+    "q": null,
+    "u": "",
+    "n": "spicchio d'aglio, peperoncino, olio EVO",
+    "x": ""
+   }
+  ],
+  "passi": [
+   "Cuoci broccoli e pasta insieme.",
+   "Scola al dente e salta in padella con olio, aglio e peperoncino.",
+   "Schiaccia con un cucchiaio qualche ciuffo di broccolo e manteca con acqua di cottura per fare una cremina che amalgami la pasta.",
+   "Completa con le mandorle tostate al posto del formaggio."
+  ]
  }
 ]
