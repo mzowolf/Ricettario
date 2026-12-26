@@ -306,5 +306,12 @@
   "pasto": "cena",
   "ricetta": 13,
   "persone": 4
+ },
+ {
+  "id": 63,
+  "data": "2026-12-24",
+  "pasto": "cena",
+  "ricetta": 9,
+  "persone": 4
  }
 ]
